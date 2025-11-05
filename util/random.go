@@ -1,8 +1,8 @@
 package util
 
 import (
-	"math/rand"
-	"time"
+	 "math/rand"
+	 "time"
 	"strings"
 )
 
